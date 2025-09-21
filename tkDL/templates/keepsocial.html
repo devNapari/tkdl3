@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KeepSocial - Social Media Downloader</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    
+</head>
+<body>
+    <!-- Navigation Bar -->
+  <nav class="navbar">
+      <div class="nav-brand"><a href="https://www.keeptik.com" style="color: var(--accent); text-decoration:none;">KeepTik</a></div>
+      <!-- Default: Light mode, so show moon -->
+      <i data-lucide="moon" id="theme-toggle" class="theme-toggle" onclick="toggleTheme()"></i>
+      <button class="nav-toggle" onclick="toggleNav()">☰</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="{{ url_for('index') }}">Home</a></li>
+        <li><a href="{{ url_for('contact') }}">Contact</a></li>
+        <li><a href="{{ url_for('blog') }}">Help</a></li>
+        <li><a href="{{ url_for('keepsocial') }}">More Downloaders</a></li>
+      </ul>
+  </nav>
+
+  <div class="container">
+    <h1>KeepSocial</h1>
+    <p>Download videos from TikTok, Instagram, Twitter (X), and Facebook.</p>
+
+    <div class="input-group">
+      <input type="text" id="video-url" placeholder="Paste video link here">
+      <button id="preview-btn">Preview</button>
+    </div>
+
+    <div id="preview-area"></div>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+  <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

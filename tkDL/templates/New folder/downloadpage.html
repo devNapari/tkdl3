@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="KeepTik.com is a free TikTok downloader that lets you save TikTok videos in HD quality without watermark. No login required." />
+  <meta name="keywords" content="TikTok downloader, keep TikTok,keep,TikTok videos, TikTok video downloader, TikTok HD download, TikTok no watermark, free TikTok downloader" />
+  <meta name="author" content="KeepTik" />
+
+  <title>TikTok Downloader</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+</head>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-K1621EWRN9"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-K1621EWRN9');
+</script>
+
+<!-- Google Adsense Code 
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7740256191547541"
+crossorigin="anonymous"></script>-->
+
+<body>
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+      <div class="nav-brand"><a href="https://www.keeptik.com" style="color: var(--accent); text-decoration:none;">KeepTik</a></div>
+      <!-- Default: Light mode, so show moon -->
+      <i data-lucide="moon" id="theme-toggle" class="theme-toggle" onclick="toggleTheme()"></i>
+      <button class="nav-toggle" onclick="toggleNav()">☰</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="{{ url_for('index') }}">Home</a></li>
+        <li><a href="{{ url_for('contact') }}">Contact</a></li>
+        <li><a href="{{ url_for('blog') }}">Help</a></li>
+        <li><a href="{{ url_for('download') }}">More Downloaders</a></li>
+      </ul>
+  </nav>
+
+  <!-- Wrapper -->
+  <br /> <br />
+  <br /> <br />
+  <div class="page-wrapper">
+    <h1>More Downloads Page</h1>
+  </div>
+
+<!-- ✅ Footer -->
+    <footer class="footer">
+        <p>© <span id="year"></span> KeepTik.com — All Rights Reserved.</p>
+        <p>Made with ❤️ by <a style=" text-decoration: none; color: #349bd6;" href="https://github.com/devNapari" target="_blank">devNapari</a></p>
+    </footer>
+</body>
+</html>

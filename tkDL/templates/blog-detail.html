@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog Post - KeepTik</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/blog.css') }}">
+  <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+  
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+      <div class="nav-brand"><a href="https://www.keeptik.com" style="color: var(--accent); text-decoration:none;">KeepTik</a></div>
+      <!-- Default: Light mode, so show moon -->
+      <i data-lucide="moon" id="theme-toggle" class="theme-toggle" onclick="toggleTheme()"></i>
+      <button class="nav-toggle" onclick="toggleNav()">☰</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="{{ url_for('index') }}">Home</a></li>
+        <li><a href="{{ url_for('contact') }}">Contact</a></li>
+        <li><a href="{{ url_for('blog') }}">Help</a></li>
+        <li><a href="{{ url_for('keepsocial') }}">KeepSocial</a></li>
+      </ul>
+  </nav>
+
+  <!-- Wrapper -->
+   <br /> <br />
+   <br /> <br />
+  <div class="page-wrapper">
+    <div class="container2">
+      <div class="blog-post">
+        <h2>How to Download TikTok Videos Without Watermark</h2>
+        <div class="meta">Published on March 1, 2025 • 5 min read</div>
+        <div class="content">
+          <p>Downloading TikTok videos without a watermark is simple with KeepTik...</p>
+          <p>Step 1: Copy the TikTok video link.</p>
+          <p>Step 2: Paste it into the input box on our homepage.</p>
+          <p>Step 3: Click Download and enjoy your HD video offline!</p>
+        </div>
+        <a href="/blog" class="back-link">← Back to Blog</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ✅ Footer -->
+    <footer class="footer">
+        <p>© <span id="year"></span> KeepTik.com — All Rights Reserved.</p>
+        <p>Made with ❤️ by <a style=" text-decoration: none; color: #349bd6;" href="https://github.com/devNapari" target="_blank">devNapari</a></p>
+    </footer>
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <script>
+    lucide.createIcons();
+  </script>
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

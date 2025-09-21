@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TikTok Downloader</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0; padding: 0;
+      display: flex; justify-content: center; align-items: flex-start;
+      min-height: 100vh;
+      background-color: var(--bg);
+      color: var(--fg);
+      transition: background-color 0.3s, color 0.3s;
+    }
+    :root[data-theme='dark'] {
+      --bg: #121212;
+      --fg: #fff;
+      --accent: #ff0050;
+    }
+    :root[data-theme='light'] {
+      --bg: #f9f9f9;
+      --fg: #000;
+      --accent: #ff0050;
+    }
+    .container {
+      margin-top: 40px;
+      max-width: 600px;
+      width: 100%;
+      text-align: center;
+    }
+
+    h1 { color: var(--accent); }
+    input {
+      width: 100%;
+      padding: 20px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      margin-bottom: 15px;
+      font-size: 16px;
+    }
+    button {
+      background: var(--accent); color: white;
+      border: none; padding: 10px 20px;
+      border-radius: 8px; font-size: 16px;
+      cursor: pointer;
+    }
+    button:disabled { opacity: 0.6; cursor: not-allowed; }
+    .preview { margin-top: 20px; display: none; }
+    .preview img, .preview video {
+      width: 100%; border-radius: 12px;
+    }
+    .spinner {
+      border: 4px solid rgba(255,255,255,0.3);
+      border-top: 4px solid var(--accent);
+      border-radius: 50%;
+      width: 24px; height: 24px;
+      animation: spin 1s linear infinite;
+      display: inline-block;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .theme-toggle {
+      position: absolute; top: 10px; right: 10px;
+      background: transparent; border: 2px solid var(--accent);
+      border-radius: 8px; padding: 5px 10px;
+      color: var(--accent); cursor: pointer;
+    }
+    /* FAQ styling */
+    .faq {
+      text-align: left;
+      font-size: 14px;
+      line-height: 1.5;
+      margin-top: 30px;
+    }
+    .faq h2 {
+      color: var(--accent);
+      font-size: 18px;
+      margin-bottom: 10px;
+    }
+    .faq p {
+      margin: 5px 0 15px;
+    }
+  </style>
+</head>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-K1621EWRN9"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-K1621EWRN9');
+</script>
+
+<!-- Google Adsense Code -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7740256191547541"
+     crossorigin="anonymous"></script>
+
+<body>
+  <button class="theme-toggle" onclick="toggleTheme()">Toggle Theme</button>
+  <div class="container">
+    <h1>KeepTik Downloader</h1>
+    <h4 style="opacity:0.5;">Download TikTok videos instantly without Watermark</h4>
+
+
+    <input type="text" id="url" placeholder="Paste TikTok URL here" />
+    <div id="preview" class="preview">
+      <div id="preview-spinner" class="spinner"></div>
+      <img id="thumb" style="display:none;" />
+      <video id="video" controls playsinline style="display:none;" controlsList="nodownload nofullscreen noremoteplayback"></video>
+      <br /><br />
+      <button id="downloadBtn">Download</button>
+      <br /><br />
+    </div>
+  
+    <!-- SEO-Optimised Intro -->
+    <p style="text-align:left; font-size:14px; line-height:1.5; margin-top:15px;">
+      <strong>KeepTik.com</strong> is your fast, free <strong>TikTok downloader</strong> that lets you 
+      <strong>keep</strong> your favorite TikTok videos in <strong>HD</strong> or <strong>4K</strong> — 
+      completely <strong>no watermark</strong>. Whether you want to save your own TikTok creations, 
+      back them up for offline viewing, or share them across platforms, KeepTik makes it simple. 
+      No apps, no sign‑ups — just paste your TikTok link, click download, and enjoy clean, 
+      high‑quality videos in seconds.
+    </p>
+
+    <!-- SEO-Optimised Features -->
+    <ul style="text-align:left; font-size:14px; line-height:1.5; padding-left:20px; margin-top:10px;">
+      <li><strong>HD TikTok Download</strong> – Save videos in HD, Full HD, or 4K quality.</li>
+      <li><strong>No Watermark</strong> – Keep your videos clean for editing or reposting.</li>
+      <li><strong>Works Everywhere</strong> – PC, Mac, iPhone, and Android supported.</li>
+      <li><strong>Fast & Secure</strong> – No login required, no tracking, no storage of your downloads.</li>
+      <li><strong>Free Forever</strong> – Unlimited downloads with minimal ads to support improvements.</li>
+    </ul>
+    <!-- End SEO Content -->
+    
+    
+    
+
+    <!-- SEO-Friendly FAQ Block -->
+    <div class="faq">
+      <h2>Frequently Asked Questions – KeepTik.com</h2>
+
+      <p><strong>What is KeepTik.com?</strong><br>
+      KeepTik.com is a <strong>free online TikTok downloader</strong> that lets you save TikTok videos in <strong>HD quality</strong> without the watermark. It works directly in your browser — no software, no sign‑up, and no login required.</p>
+
+      <p><strong>How do I download TikTok videos without a watermark?</strong><br>
+      Copy the TikTok video link, paste it into the <strong>KeepTik</strong> download box, click <em>Download</em>, and choose your preferred quality. In seconds, you’ll have a clean, watermark‑free video saved to your device.</p>
+
+      <p><strong>Can I use KeepTik.com on my phone?</strong><br>
+      Yes. Our <strong>TikTok downloader</strong> works on iPhone, Android, and tablets, as well as on desktop browsers like Chrome, Safari, and Edge.</p>
+
+      <p><strong>Does KeepTik.com support HD TikTok downloads?</strong><br>
+      Absolutely. You can <strong>keep</strong> your TikTok videos in HD, Full HD, or even 4K resolution for the best viewing experience.</p>
+
+      <p><strong>Is KeepTik.com safe to use?</strong><br>
+      Yes. We never ask for your TikTok login, and we don’t store your videos or track your download history. Your use of our <strong>TikTok downloader</strong> is completely private.</p>
+
+      <p><strong>Is KeepTik.com free?</strong><br>
+      Yes — all downloads are free and unlimited. We only display minimal ads to support service improvements.</p>
+
+      <p><strong>Can I download private TikTok videos?</strong><br>
+      You can only download private videos if you have permission and access to view them. KeepTik.com does not bypass TikTok’s privacy settings.</p>
+    </div>
+    <!-- End FAQ -->
+  </div>
+
+  <script>
+    const urlInput = document.getElementById("url");
+    const previewDiv = document.getElementById("preview");
+    const previewSpinner = document.getElementById("preview-spinner");
+    const thumb = document.getElementById("thumb");
+    const video = document.getElementById("video");
+    const downloadBtn = document.getElementById("downloadBtn");
+
+    function toggleTheme() {
+      const current = document.documentElement.getAttribute("data-theme");
+      document.documentElement.setAttribute("data-theme", current === "dark" ? "light" : "dark");
+    }
+
+    async function fetchPreview(url) {
+      previewDiv.style.display = "block";
+      previewSpinner.style.display = "inline-block";
+      thumb.style.display = "none";
+      video.style.display = "none";
+      try {
+        const res = await fetch("/preview", {
+          method: "POST",
+          headers: {"Content-Type": "application/json"},
+          body: JSON.stringify({url})
+        });
+        const data = await res.json();
+        if (data.error) throw new Error(data.error);
+        thumb.src = data.thumb_url;
+        thumb.style.display = "block";
+        video.src = data.video_url;
+        video.style.display = "none"; // keep thumbnail instead of autoplay
+      } catch (e) {
+        alert("Could not load preview.");
+      } finally {
+        previewSpinner.style.display = "none";
+      }
+    }
+
+    urlInput.addEventListener("input", () => {
+      const url = urlInput.value.trim();
+      if (url) {
+        setTimeout(() => fetchPreview(url), 1000);
+      }
+    });
+
+    downloadBtn.addEventListener("click", async () => {
+      const url = urlInput.value.trim();
+      if (!url) return;
+      downloadBtn.disabled = true;
+      const oldText = downloadBtn.textContent;
+      downloadBtn.innerHTML = '<div class="spinner"></div>';
+      try {
+        const res = await fetch("/download", {
+          method: "POST",
+          headers: {"Content-Type": "application/json"},
+          body: JSON.stringify({url})
+        });
+        const data = await res.json();
+        if (data.error) throw new Error(data.error);
+        const a = document.createElement("a");
+        a.href = data.download_url;
+        a.download = "";
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+      } catch (e) {
+        alert("Download failed.");
+      } finally {
+        downloadBtn.disabled = false;
+        downloadBtn.textContent = oldText;
+      }
+    });
+  </script>
+</body>
+</html>

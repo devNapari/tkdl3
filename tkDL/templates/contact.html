@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - KeepTik</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <!--<link rel="stylesheet" href="{{ url_for('static', filename='css/blog.css') }}">
+  <script src="{{ url_for('static', filename='js/main.js') }}"></script>-->
+
+</head>
+<body>
+    <!-- Navigation Bar -->
+  <nav class="navbar">
+      <div class="nav-brand"><a href="https://www.keeptik.com" style="color: var(--accent); text-decoration:none;">KeepTik</a></div>
+      <!-- Default: Light mode, so show moon -->
+      <i data-lucide="moon" id="theme-toggle" class="theme-toggle" onclick="toggleTheme()"></i>
+      <button class="nav-toggle" onclick="toggleNav()">☰</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="{{ url_for('index') }}">Home</a></li>
+        <li><a href="{{ url_for('contact') }}">Contact</a></li>
+        <li><a href="{{ url_for('blog') }}">Help</a></li>
+        <li><a href="{{ url_for('keepsocial') }}">KeepSocial</a></li>
+      </ul>
+  </nav>
+
+  <!-- Wrapper -->
+   <br /> <br />
+   <br /> <br />
+  <div class="page-wrapper">
+    <div class="container2">
+      <h1>Contact Us</h1>
+      <p style="opacity:0.7;">We’d love to hear from you! Send us a message below.</p>
+
+      <form class="contact-form" method="POST" action="/send-message">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+        <textarea name="message" placeholder="Your Message" rows="6" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+  </div>
+
+<!-- ✅ Footer -->
+    <footer class="footer">
+        <p>© <span id="year"></span> KeepTik.com — All Rights Reserved.</p>
+        <p>Made with ❤️ by <a style=" text-decoration: none; color: #349bd6;" href="https://github.com/devNapari" target="_blank">devNapari</a></p>
+    </footer>
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <script>
+    lucide.createIcons();
+  </script>
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

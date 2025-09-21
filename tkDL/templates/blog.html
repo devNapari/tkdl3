@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="KeepTik.com is a free TikTok downloader that lets you save TikTok videos in HD quality without watermark. No login required." />
+  <meta name="keywords" content="TikTok downloader, keep TikTok,keep,TikTok videos, TikTok video downloader, TikTok HD download, TikTok no watermark, free TikTok downloader" />
+  <meta name="author" content="KeepTik" />
+
+  <title>TikTok Downloader</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/blog.css') }}">
+  <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Bar -->
+  <nav class="navbar">
+      <div class="nav-brand"><a href="https://www.keeptik.com" style="color: var(--accent); text-decoration:none;">KeepTik</a></div>
+      <!-- Default: Light mode, so show moon -->
+      <i data-lucide="moon" id="theme-toggle" class="theme-toggle" onclick="toggleTheme()"></i>
+      <button class="nav-toggle" onclick="toggleNav()">☰</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="{{ url_for('index') }}">Home</a></li>
+        <li><a href="{{ url_for('contact') }}">Contact</a></li>
+        <li><a href="{{ url_for('blog') }}">Help</a></li>
+        <li><a href="{{ url_for('keepsocial') }}">KeepSocial</a></li>
+      </ul>
+  </nav>
+
+  <!-- Wrapper -->
+   <br /> <br />
+   <br /> <br />
+  <div class="page-wrapper">
+    <div class="container2">
+      <h1>Our Blog</h1>
+      <p style="opacity:0.7;">Tips, tutorials, and updates on TikTok downloads</p>
+
+      <div class="blog-list">
+        <div class="blog-card">
+          <h3><a href="/blog/1">How to Download TikTok Videos Without Watermark</a></h3>
+          <p class="excerpt">Step-by-step guide on saving TikTok videos in HD quality...</p>
+          <a href="/blog/1" class="read-more">Read More</a>
+        </div>
+
+        <div class="blog-card">
+          <h3><a href="/blog/2">Top 5 TikTok Trends This Month</a></h3>
+          <p class="excerpt">From dance challenges to viral sounds, here’s what’s trending...</p>
+          <a href="/blog/2" class="read-more">Read More</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ✅ Footer -->
+    <footer class="footer">
+        <p>© <span id="year"></span> KeepTik.com — All Rights Reserved.</p>
+        <p>Made with ❤️ by <a style=" text-decoration: none; color: #349bd6;" href="https://github.com/devNapari" target="_blank">devNapari</a></p>
+    </footer>
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <script>
+    lucide.createIcons();
+  </script>
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

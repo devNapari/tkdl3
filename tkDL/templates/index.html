@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="KeepTik.com is a free TikTok downloader that lets you save TikTok videos in HD quality without watermark. No login required." />
+  <meta name="keywords" content="TikTok downloader, keep TikTok,keep,TikTok videos, TikTok video downloader, TikTok HD download, TikTok no watermark, free TikTok downloader" />
+  <meta name="author" content="KeepTik" />
+
+  <title>TikTok Downloader</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+</head>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-K1621EWRN9"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-K1621EWRN9');
+</script>
+
+<!-- Google Adsense Code 
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7740256191547541"
+crossorigin="anonymous"></script>-->
+
+<body>
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+      <div class="nav-brand"><a href="https://www.keeptik.com" style="color: var(--accent); text-decoration:none;">KeepTik</a></div>
+      <!-- Default: Light mode, so show moon -->
+      <i data-lucide="moon" id="theme-toggle" class="theme-toggle" onclick="toggleTheme()"></i>
+      <button class="nav-toggle" onclick="toggleNav()">☰</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="{{ url_for('index') }}">Home</a></li>
+        <li><a href="{{ url_for('contact') }}">Contact</a></li>
+        <li><a href="{{ url_for('blog') }}">Help</a></li>
+        <li><a href="{{ url_for('keepsocial') }}">More Downloaders</a></li>
+      </ul>
+  </nav>
+
+  <!-- Wrapper -->
+  <br /> <br />
+  <br /> <br />
+  <div class="page-wrapper">
+    <div class="container">
+      <h1>KeepTik Downloader</h1>
+      <h4 style="opacity:0.5;">Download TikTok videos instantly without Watermark</h4>
+      <input type="text" id="url" placeholder="Paste TikTok URL here" />
+      <div id="preview" class="preview">
+        <div id="preview-spinner" class="spinner"></div>
+        <img id="thumb" style="display:none;" />
+        <video id="video" controls playsinline style="display:none;" controlsList="nodownload nofullscreen noremoteplayback"></video>
+        <br /><br />
+      </div>
+      <button id="downloadBtn">Download</button>
+      <br /><br />
+    </div>
+
+    <hr/>
+
+    <div class="container2">
+      <div class="intro">
+        <h2>About KeepTik Downloader</h2>
+        <p style="text-align:left; font-size:15px; line-height:1.5; margin-top:15px;">
+          <strong>KeepTik</strong> is your fast, free <strong>TikTok downloader</strong> that lets you save TikTok videos in high definition without a watermark.
+          Whether you're looking to keep a funny clip, an inspiring dance, or a useful tutorial, KeepTik makes it easy to download and enjoy your TikTok content offline.
+          Completely free to use, no login is required. Start downloading TikTok videos today with KeepTik!
+        </p>
+      </div>
+
+
+
+    <!--<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7740256191547541"
+         crossorigin="anonymous"></script> 
+          main Page Ad 
+         <ins class="adsbygoogle"
+         style="display:block"
+         data-ad-client="ca-pub-7740256191547541"
+         data-ad-slot="1833235384"
+         data-ad-format="auto"
+         data-full-width-responsive="true"></ins>
+        <script>
+         (adsbygoogle = window.adsbygoogle || []).push({});
+    </script>-->
+
+      <!-- How it Works -->
+      <div class="how-it-works">
+        <h2 style="text-align: center; margin-top:0; opacity: 0.8;">How it Works</h2>
+        <div class="how-cards">
+            <div class="how-card">
+                <div class="icon-circle">
+                    <i data-lucide="copy"></i>
+                </div>
+                <h3>1. Copy TikTok Link</h3>
+                <p>Open TikTok and copy the link of the video you want to download.</p>
+            </div>
+            <div class="how-card">
+                <div class="icon-circle">
+                    <i data-lucide="link"></i>
+                </div>
+                <h3>2. Paste URL</h3>
+                <p>Paste the copied link into the input box above and wait for the preview.</p>
+            </div>
+            <div class="how-card">
+                <div class="icon-circle">
+                    <i data-lucide="download"></i>
+                </div>
+                <h3>3. Download Video</h3>
+                <p>Click the "Download" button to save the video without watermark.</p>
+            </div>
+        </div>
+      </div>
+
+      <div class="seoFetures">
+        <h2 style="opacity: 0.8;">Best Features</h2>
+        <ul>
+          <p><li style="font-size: 18px;"><strong>HD TikTok Download</strong> – Save videos in HD, Full HD, or 4K quality.</li></p>
+          <p><li style="font-size: 18px;"><strong>No Watermark</strong> – Keep your videos clean for editing or reposting.</li></p>
+          <p><li style="font-size: 18px;"><strong>Works Everywhere</strong> – PC, Mac, iPhone, and Android supported.</li></p>
+          <p><li style="font-size: 18px;"><strong>Fast & Secure</strong> – No login required, no tracking, no storage of your downloads.</li></p>
+          <p><li style="font-size: 18px;"><strong>Free Forever</strong> – Unlimited downloads with minimal ads to support improvements.</li></p>
+        </ul>
+      </div>
+
+      <!-- FAQ -->
+      <div class="faqblock"s style="margin-top:50px;">
+        <div class="faq">
+            <h2>Frequently Asked Questions – KeepTik.com</h2>
+            <p><strong>What is KeepTik.com?</strong><br>
+            KeepTik is a free online TikTok downloader that allows you to download TikTok videos without a watermark.</p>
+
+            <p><strong>How do I download TikTok videos without a watermark?</strong><br>
+            Copy the TikTok video link, paste it into the input box above, wait for auto preview and click "Download."</p>
+
+            <p><strong>Can I use KeepTik.com on my phone?</strong><br>
+            Yes. Our TikTok downloader works on all devices, including smartphones and tablets.</p>
+
+            <!-- Hidden extra questions -->
+            <div class="hidden" id="more-faq">
+                <p><strong>Does KeepTik.com support HD TikTok downloads?</strong><br>
+                Absolutely. You can keep videos in HD...</p>
+
+                <p><strong>Is KeepTik.com safe to use?</strong><br>
+                Yes. We never ask for your TikTok login...</p>
+
+                <p><strong>Is KeepTik.com free?</strong><br>
+                Yes — all downloads are free...</p>
+
+                <p><strong>Can I download private TikTok videos?</strong><br>
+                You can only download private videos...</p>
+            </div>
+
+            <!-- Toggle button -->
+            <span class="read-more" onclick="toggleFAQ()">Read More</span>
+        </div>
+    </div>
+    </div>
+    </div>
+
+    <!-- ✅ Footer -->
+    <footer class="footer">
+        <p>© <span id="year"></span> KeepTik.com — All Rights Reserved.</p>
+        <p>Made with ❤️ by <a style=" text-decoration: none; color: #349bd6;" href="https://github.com/devNapari" target="_blank">devNapari</a></p>
+    </footer>
+
+
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <script>
+    lucide.createIcons();
+  </script>
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
